@@ -1,0 +1,36 @@
+codigo,produto,categoria,preco_unitario,unidade,estoque,estoque_minimo,descricao
+001,Semente de Soja Brasmax Bônus,Sementes,320.00,saco 40kg,45,10,Cultivar precoce grupo de maturação 6.0
+002,Semente de Milho Agroeste AS1757,Sementes,890.00,saco 20kg,22,5,Híbrido simples alta produtividade
+003,Semente de Trigo TBIO Toruk,Sementes,185.00,saco 40kg,30,8,Ciclo precoce resistente a ferrugem
+004,Semente de Aveia Preta IAPAR 61,Sementes,95.00,saco 40kg,60,15,Cobertura de solo e pastagem
+005,Semente de Azevém Comum,Sementes,78.00,saco 25kg,40,10,Forrageira de inverno
+006,Ureia 46% Granulada,Fertilizantes,145.00,saco 50kg,120,30,Adubo nitrogenado solúvel
+007,MAP 11-52-00,Fertilizantes,210.00,saco 50kg,80,20,Fosfato monoamônico
+008,KCl 60% Granulado,Fertilizantes,175.00,saco 50kg,95,25,Cloreto de potássio
+009,NPK 05-20-20,Fertilizantes,165.00,saco 50kg,110,25,Formulado para plantio
+010,Calcário Dolomítico PRNT 85%,Fertilizantes,32.00,tonelada,200,50,Correção de acidez do solo
+011,Glifosato Roundup Original,Defensivos,68.00,litro,150,40,Herbicida pós-emergente não seletivo
+012,2-4D Amina 806,Defensivos,42.00,litro,90,20,Herbicida seletivo folha larga
+013,Atrazina Nortox 500 SC,Defensivos,38.00,litro,75,15,Herbicida pré e pós-emergente milho
+014,Fungicida Opera,Defensivos,185.00,litro,35,10,Controle de ferrugem da soja
+015,Inseticida Engeo Pleno,Defensivos,145.00,litro,40,10,Controle de lagartas e percevejos
+016,Ração Boi Engorda 18%,Ração Animal,89.00,saco 40kg,80,20,Ração para confinamento bovino
+017,Ração Equinos Manutenção,Ração Animal,72.00,saco 25kg,35,10,Ração farelada para cavalos
+018,Sal Mineral Fosbovi 40,Ração Animal,125.00,saco 25kg,55,15,Suplemento mineral para bovinos
+019,Núcleo Leite 20%,Ração Animal,98.00,saco 25kg,45,10,Núcleo para vacas em lactação
+020,Arame Farpado Belgo 500m,Cercas e Ferragens,385.00,rolo 500m,25,5,Arame galvanizado para cercas
+021,Mourão de Eucalipto Tratado 2.2m,Cercas e Ferragens,28.00,unidade,200,50,Mourão autoclavado para cercas
+022,Grampo para Cerca 1kg,Cercas e Ferragens,22.00,kg,60,15,Grampo galvanizado 7/8
+023,Tela Campestre 1.50m 100m,Cercas e Ferragens,890.00,rolo 100m,8,2,Tela galvanizada para pastagem
+024,Ivermectina 1% Ivomec 500ml,Veterinário,95.00,frasco 500ml,30,8,Antiparasitário injetável bovinos
+025,Vacina Aftosa Ourovac,Veterinário,2.80,dose,500,100,Vacina contra febre aftosa
+026,Mata-Bicheira Lepecid Spray 500ml,Veterinário,45.00,frasco 500ml,40,10,Larvicida e cicatrizante
+027,Vermífugo Ripercol 150F,Veterinário,68.00,litro,25,5,Vermífugo oral para bovinos e ovinos
+028,Luva de Procedimento cx 100un,Veterinário,38.00,caixa,20,5,Luva descartável látex
+029,Mangueira de Jardim 1/2 50m,Irrigação,89.00,rolo 50m,15,3,Mangueira PVC flexível
+030,Aspersor Setorial Fabrimar,Irrigação,45.00,unidade,25,5,Aspersor de impacto para irrigação
+031,Bota de Borracha Cano Longo,EPI,55.00,par,20,5,Bota PVC para uso rural
+032,Luva de Vaqueta,EPI,32.00,par,30,8,Luva de couro para trabalho pesado
+033,Enxada Tramontina 2.5lb,Ferramentas,65.00,unidade,18,5,Enxada com cabo de madeira
+034,Pá de Corte Tramontina,Ferramentas,58.00,unidade,12,3,Pá com cabo longo de madeira
+035,Pulverizador Costal 20L Jacto,Ferramentas,320.00,unidade,8,2,Pulverizador manual costal
