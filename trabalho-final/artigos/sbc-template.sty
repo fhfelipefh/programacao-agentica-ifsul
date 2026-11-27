@@ -1,0 +1,88 @@
+% sbc-template.sty
+% Style file for SBC (Sociedade Brasileira de Computacao) conference papers
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{sbc-template}[2003/03/18 - SBC template package]
+
+\RequirePackage{times}
+
+% Margins
+\setlength{\paperheight}{297mm}
+\setlength{\paperwidth}{210mm}
+\setlength{\voffset}{-1in}
+\setlength{\hoffset}{-1in}
+\setlength{\topmargin}{35mm}
+\setlength{\headheight}{0mm}
+\setlength{\headsep}{0mm}
+\setlength{\textheight}{237mm}
+\setlength{\footskip}{10mm}
+\setlength{\textwidth}{150mm}
+\setlength{\oddsidemargin}{30mm}
+\setlength{\evensidemargin}{30mm}
+
+% Paragraphs
+\setlength{\parindent}{7mm}
+\setlength{\parskip}{0mm}
+
+% Title and authors
+\def\maketitle{\par
+ \begingroup
+   \def\thefootnote{\fnsymbol{footnote}}%
+   \def\@makefnmark{\hbox to\z@{$\m@th^{\@thefnmark}$\hss}}%
+   \long\def\@makefntext##1{\parindent 1em\noindent
+            \hbox to1.8em{\hss$\m@th^{\@thefnmark}$}##1}%
+   \if@twocolumn
+     \twocolumn[\@maketitle]%
+     \else \newpage
+     \global\@topnum\z@
+     \@maketitle \fi\thispagestyle{empty}\@thanks
+ \endgroup
+ \setcounter{footnote}{0}%
+ \let\maketitle\relax
+ \let\@maketitle\relax
+ \gdef\@thanks{}\gdef\@author{}\gdef\@title{}\let\thanks\relax}
+
+\def\@maketitle{\newpage
+ \null
+ \begin{center}%
+  {\bfseries\Large \@title \par}%
+  \vskip 1.5em
+  {\large
+   \lineskip .5em
+   \begin{tabular}[t]{c}\@author
+   \end{tabular}\par}%
+  \vskip 1em
+ \end{center}%
+ \par
+ \vskip 1.5em}
+
+% Abstract and Resumo
+\renewenvironment{abstract}{%
+      \begin{center}%
+        {\bfseries Abstract\vspace{-.5em}\vspace{\z@}}%
+      \end{center}%
+      \quotation\small}%
+      {\endquotation}
+
+\newenvironment{resumo}{%
+      \begin{center}%
+        {\bfseries Resumo\vspace{-.5em}\vspace{\z@}}%
+      \end{center}%
+      \quotation\small}%
+      {\endquotation}
+
+% Sections
+\def\section{\@startsection {section}{1}{\z@}%
+                                   {-3.5ex \@plus -1ex \@minus -.2ex}%
+                                   {2.3ex \@plus.2ex}%
+                                   {\normalfont\large\bfseries}}
+\def\subsection{\@startsection{subsection}{2}{\z@}%
+                                     {-3.25ex\@plus -1ex \@minus -.2ex}%
+                                     {1.5ex \@plus .2ex}%
+                                     {\normalfont\normalsize\bfseries}}
+
+% Institutions
+\def\address#1{\gdef\@address{#1}}
+\def\email#1{\gdef\@email{#1}}
+\def\inst#1{$^{#1}$}
+
+\endinput
